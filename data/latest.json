@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-27T14:00:11.638381Z",
+  "generated_at": "2026-11-28T13:50:41.774970Z",
   "metrics": {
-    "date": "2026-11-26",
-    "ctl": 25.230354,
-    "atl": 17.650824,
-    "form": 7.6,
-    "eftp": 231.88264,
-    "resting_hr": null,
+    "date": "2026-11-27",
+    "ctl": 24.636726,
+    "atl": 15.301109,
+    "form": 9.3,
+    "eftp": 231.65077,
+    "resting_hr": 50,
     "hrv": null,
-    "hrv_avg_7d_precedenti": 55.4,
+    "hrv_avg_7d_precedenti": 52.1,
     "sleep_hours": null,
-    "stress_medio": null
+    "stress_medio": 42
   },
   "attivita_oggi": [],
-  "judgment": "Nessuna attività registrata oggi. Dati mancanti: sonno, HRV odierna, resting HR e stress non disponibili, quindi non posso valutare l'avviso sonno (<6h) né quello HRV (serve anche conferma di seduta di qualità, assente oggi). Forma a 7.6, in leggera freschezza: nessun'azione richiesta, resto in attesa di dati completi domani."
+  "judgment": "Dati di oggi: nessuna attività registrata, quindi nessuna seduta di qualità da valutare — l'avviso HRV non si applica anche se la media 7gg (52.1) andrebbe monitorata nei prossimi giorni di qualità. Ore di sonno non disponibili (dato mancante, non posso stimarle). Form a 9.3 e CTL/ATL in equilibrio: nessun segnale di affaticamento. Nessun altro avviso rilevante oggi."
 }
