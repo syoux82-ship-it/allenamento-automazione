@@ -1,17 +1,39 @@
 {
-  "generated_at": "2026-11-28T13:50:41.774970Z",
+  "generated_at": "2026-11-29T13:56:26.717860Z",
   "metrics": {
-    "date": "2026-11-27",
-    "ctl": 24.636726,
-    "atl": 15.301109,
-    "form": 9.3,
-    "eftp": 231.65077,
+    "date": "2026-11-28",
+    "ctl": 25.283894,
+    "atl": 21.689869,
+    "form": 3.6,
+    "eftp": 230.95653,
     "resting_hr": 50,
-    "hrv": null,
-    "hrv_avg_7d_precedenti": 52.1,
-    "sleep_hours": null,
-    "stress_medio": 42
+    "hrv": 41.0,
+    "hrv_avg_7d_precedenti": 50.0,
+    "sleep_hours": 5.6,
+    "stress_medio": 38
   },
-  "attivita_oggi": [],
-  "judgment": "Dati di oggi: nessuna attività registrata, quindi nessuna seduta di qualità da valutare — l'avviso HRV non si applica anche se la media 7gg (52.1) andrebbe monitorata nei prossimi giorni di qualità. Ore di sonno non disponibili (dato mancante, non posso stimarle). Form a 9.3 e CTL/ATL in equilibrio: nessun segnale di affaticamento. Nessun altro avviso rilevante oggi."
+  "attivita_oggi": [
+    {
+      "nome": "Bianzè Camminata",
+      "tipo": "walking",
+      "durata_min": 55.7,
+      "distanza_km": 2.0,
+      "potenza_media": null
+    },
+    {
+      "nome": "Borgo Vercelli Attività a tempo",
+      "tipo": "stop_watch",
+      "durata_min": 109.7,
+      "distanza_km": 0.3,
+      "potenza_media": null
+    },
+    {
+      "nome": "Ciclismo indoor",
+      "tipo": "indoor_cycling",
+      "durata_min": 110.7,
+      "distanza_km": 56.5,
+      "potenza_media": 160.0
+    }
+  ],
+  "judgment": "**Avviso:** Sonno insufficiente ieri notte (5.6h, sotto la soglia delle 6h) — tienine conto nella gestione del carico di oggi/domani, specialmente se prevista una seduta intensa.\n\nNota: HRV oggi (41) è sotto la media dei 7gg precedenti (50), ma la sessione odierna (ciclismo indoor a ~160W, circa 69% dell'eFTP) è Z2, non seduta di qualità — quindi non emetto l'avviso HRV come da regola."
 }
