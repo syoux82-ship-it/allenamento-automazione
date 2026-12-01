@@ -1,32 +1,17 @@
 {
-  "generated_at": "2026-11-30T16:31:21.947970Z",
+  "generated_at": "2026-12-01T23:25:41.855381Z",
   "metrics": {
-    "date": "2026-11-29",
-    "ctl": 26.28893,
-    "atl": 27.85477,
-    "form": -1.6,
-    "eftp": 230.72557,
-    "resting_hr": 45,
-    "hrv": 44.0,
-    "hrv_avg_7d_precedenti": 48.2,
-    "sleep_hours": 8.4,
-    "stress_medio": 34
+    "date": "2026-11-30",
+    "ctl": 25.670397,
+    "atl": 24.146685,
+    "form": 1.5,
+    "eftp": 230.49484,
+    "resting_hr": 48,
+    "hrv": 35.0,
+    "hrv_avg_7d_precedenti": 45.8,
+    "sleep_hours": 6.2,
+    "stress_medio": 31
   },
-  "attivita_oggi": [
-    {
-      "nome": "Ciclismo indoor",
-      "tipo": "indoor_cycling",
-      "durata_min": 74.0,
-      "distanza_km": null,
-      "potenza_media": null
-    },
-    {
-      "nome": "Ciclismo indoor",
-      "tipo": "indoor_cycling",
-      "durata_min": 92.7,
-      "distanza_km": 44.1,
-      "potenza_media": 162.0
-    }
-  ],
-  "judgment": "(giudizio non disponibile: nessun blocco di testo nella risposta dell'AI)"
+  "attivita_oggi": [],
+  "judgment": "Nessun avviso da segnalare oggi."
 }
