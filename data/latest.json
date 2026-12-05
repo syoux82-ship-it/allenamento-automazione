@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-04T05:42:07.237322Z",
+  "generated_at": "2026-12-05T13:58:34.252328Z",
   "metrics": {
-    "date": "2026-12-03",
-    "ctl": 25.463034,
-    "atl": 23.577335,
-    "form": 1.9,
-    "eftp": 230.26434,
-    "resting_hr": 45,
-    "hrv": 40.0,
-    "hrv_avg_7d_precedenti": 42.8,
-    "sleep_hours": 7.4,
-    "stress_medio": 22
+    "date": "2026-12-04",
+    "ctl": 26.228573,
+    "atl": 28.159752,
+    "form": -1.9,
+    "eftp": 255.0,
+    "resting_hr": 44,
+    "hrv": 46.0,
+    "hrv_avg_7d_precedenti": 41.7,
+    "sleep_hours": 8.4,
+    "stress_medio": 19
   },
-  "attivita_oggi": [],
-  "judgment": "Nessun avviso: nessuna attività registrata oggi, sonno regolare (7.4h) e l'HRV, pur leggermente sotto la media dei 7 giorni precedenti, non richiede segnalazione in assenza di una seduta di qualità odierna."
+  "attivita_oggi": [
+    {
+      "nome": "Ciclismo indoor",
+      "tipo": "indoor_cycling",
+      "durata_min": 69.1,
+      "distanza_km": 33.4,
+      "potenza_media": 155.0
+    }
+  ],
+  "judgment": "Nessun avviso: i parametri sono tutti nella norma (sonno 8.4h, HRV oggi 46 sopra la media dei 7 giorni precedenti, seduta odierna di tipo endurance non di qualità)."
 }
