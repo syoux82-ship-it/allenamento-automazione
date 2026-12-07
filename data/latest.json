@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-06T14:08:58.300347Z",
+  "generated_at": "2026-12-07T16:36:56.035514Z",
   "metrics": {
-    "date": "2026-12-05",
-    "ctl": 28.270159,
-    "atl": 39.453865,
-    "form": -11.2,
+    "date": "2026-12-06",
+    "ctl": 27.60501,
+    "atl": 35.79915,
+    "form": -8.2,
     "eftp": 255.0,
-    "resting_hr": 49,
-    "hrv": 30.0,
-    "hrv_avg_7d_precedenti": 42.3,
-    "sleep_hours": 5.2,
-    "stress_medio": 37
+    "resting_hr": 46,
+    "hrv": 34.0,
+    "hrv_avg_7d_precedenti": 40.7,
+    "sleep_hours": 8.4,
+    "stress_medio": 23
   },
   "attivita_oggi": [
     {
-      "nome": "Borgo Vercelli Gravel/Ciclismo su sterrato",
-      "tipo": "gravel_cycling",
-      "durata_min": 203.0,
-      "distanza_km": 84.6,
-      "potenza_media": 138.0
+      "nome": "Borgo Vercelli Attività a tempo",
+      "tipo": "stop_watch",
+      "durata_min": 92.7,
+      "distanza_km": 11.2,
+      "potenza_media": null
     }
   ],
-  "judgment": "Sonno insufficiente (5.2h < 6h): recupero compromesso, attenzione a non accumulare fatica nei prossimi giorni. HRV oggi basso (30 vs media 42.3) ma la sessione odierna è gravel a bassa intensità (138W, ~54% eFTP), non una seduta di qualità: non sollevo avviso specifico secondo la regola. Form molto negativa (-11.2) conferma un carico di fatica el"
+  "judgment": "Nessun avviso critico secondo le regole: sonno regolare (8.4h) e HRV sotto media ma senza seduta di qualità confermata oggi (dato di potenza mancante, attività generica a tempo), quindi non"
 }
