@@ -1,25 +1,17 @@
 {
-  "generated_at": "2026-12-07T16:36:56.035514Z",
+  "generated_at": "2026-12-08T16:10:49.206033Z",
   "metrics": {
-    "date": "2026-12-06",
-    "ctl": 27.60501,
-    "atl": 35.79915,
-    "form": -8.2,
+    "date": "2026-12-07",
+    "ctl": 26.95551,
+    "atl": 31.033491,
+    "form": -4.1,
     "eftp": 255.0,
-    "resting_hr": 46,
-    "hrv": 34.0,
-    "hrv_avg_7d_precedenti": 40.7,
-    "sleep_hours": 8.4,
-    "stress_medio": 23
+    "resting_hr": 43,
+    "hrv": 39.0,
+    "hrv_avg_7d_precedenti": 39.3,
+    "sleep_hours": 8.1,
+    "stress_medio": 26
   },
-  "attivita_oggi": [
-    {
-      "nome": "Borgo Vercelli Attività a tempo",
-      "tipo": "stop_watch",
-      "durata_min": 92.7,
-      "distanza_km": 11.2,
-      "potenza_media": null
-    }
-  ],
-  "judgment": "Nessun avviso critico secondo le regole: sonno regolare (8.4h) e HRV sotto media ma senza seduta di qualità confermata oggi (dato di potenza mancante, attività generica a tempo), quindi non"
+  "attivita_oggi": [],
+  "judgment": "Nessun avviso: sonno regolare (8.1h), HRV in linea con la media recente e nessuna attività registrata oggi, quindi la regola sulla seduta di qualità non si applica."
 }
