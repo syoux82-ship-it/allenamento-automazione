@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-08T16:10:49.206033Z",
+  "generated_at": "2026-12-09T18:40:16.561149Z",
   "metrics": {
-    "date": "2026-12-07",
-    "ctl": 26.95551,
-    "atl": 31.033491,
-    "form": -4.1,
+    "date": "2026-12-08",
+    "ctl": 26.321291,
+    "atl": 29.697811,
+    "form": -3.4,
     "eftp": 255.0,
-    "resting_hr": 43,
-    "hrv": 39.0,
-    "hrv_avg_7d_precedenti": 39.3,
-    "sleep_hours": 8.1,
-    "stress_medio": 26
+    "resting_hr": 42,
+    "hrv": 45.0,
+    "hrv_avg_7d_precedenti": 39.9,
+    "sleep_hours": 7.8,
+    "stress_medio": 20
   },
-  "attivita_oggi": [],
-  "judgment": "Nessun avviso: sonno regolare (8.1h), HRV in linea con la media recente e nessuna attività registrata oggi, quindi la regola sulla seduta di qualità non si applica."
+  "attivita_oggi": [
+    {
+      "nome": "1h Z2",
+      "tipo": "indoor_cycling",
+      "durata_min": 58.4,
+      "distanza_km": 30.2,
+      "potenza_media": 150.0
+    }
+  ],
+  "judgment": "Nessun avviso: sonno regolare (7.8h) e seduta odierna di tipo Z2 (non di qualità), quindi il criterio HRV non si applica anche se la media dei 7 giorni precedenti (39.9) era sotto il valore odierno (45)."
 }
