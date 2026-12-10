@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-09T18:40:16.561149Z",
+  "generated_at": "2026-12-10T20:32:31.007434Z",
   "metrics": {
-    "date": "2026-12-08",
-    "ctl": 26.321291,
-    "atl": 29.697811,
-    "form": -3.4,
+    "date": "2026-12-09",
+    "ctl": 27.58426,
+    "atl": 36.394146,
+    "form": -8.8,
     "eftp": 255.0,
-    "resting_hr": 42,
-    "hrv": 45.0,
-    "hrv_avg_7d_precedenti": 39.9,
-    "sleep_hours": 7.8,
-    "stress_medio": 20
+    "resting_hr": 41,
+    "hrv": 55.0,
+    "hrv_avg_7d_precedenti": 40.6,
+    "sleep_hours": 7.3,
+    "stress_medio": 25
   },
   "attivita_oggi": [
     {
-      "nome": "1h Z2",
+      "nome": "Borgo Vercelli Ciclismo indoor",
       "tipo": "indoor_cycling",
-      "durata_min": 58.4,
-      "distanza_km": 30.2,
-      "potenza_media": 150.0
+      "durata_min": 71.9,
+      "distanza_km": 31.0,
+      "potenza_media": 169.0
     }
   ],
-  "judgment": "Nessun avviso: sonno regolare (7.8h) e seduta odierna di tipo Z2 (non di qualità), quindi il criterio HRV non si applica anche se la media dei 7 giorni precedenti (39.9) era sotto il valore odierno (45)."
+  "judgment": "Nessun avviso: i parametri rientrano nelle soglie previste (sonno 7.3h, HRV oggi sopra la media recente, seduta odierna non di qualità)."
 }
