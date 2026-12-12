@@ -1,32 +1,25 @@
 {
-  "generated_at": "2026-12-11T21:40:18.726679Z",
+  "generated_at": "2026-12-12T20:22:40.507612Z",
   "metrics": {
-    "date": "2026-12-10",
-    "ctl": 26.93525,
-    "atl": 31.54928,
-    "form": -4.6,
+    "date": "2026-12-11",
+    "ctl": 26.301508,
+    "atl": 29.079962,
+    "form": -2.8,
     "eftp": 255.0,
-    "resting_hr": 45,
-    "hrv": 40.0,
+    "resting_hr": 43,
+    "hrv": 43.0,
     "hrv_avg_7d_precedenti": 41.3,
-    "sleep_hours": 5.5,
-    "stress_medio": 29
+    "sleep_hours": 7.6,
+    "stress_medio": 25
   },
   "attivita_oggi": [
     {
-      "nome": "Rho Camminata",
-      "tipo": "walking",
-      "durata_min": 25.8,
-      "distanza_km": 1.8,
-      "potenza_media": null
-    },
-    {
-      "nome": "Rho Camminata",
-      "tipo": "walking",
-      "durata_min": 19.5,
-      "distanza_km": 1.4,
+      "nome": "Pesi",
+      "tipo": "strength_training",
+      "durata_min": 55.9,
+      "distanza_km": null,
       "potenza_media": null
     }
   ],
-  "judgment": "**Avviso sonno**: 5.5 ore di sonno, sotto le 6 ore raccomandate — monitorare recupero nei prossimi giorni.\n\nForm a -4.6 e ATL > CTL: fatica accumulata, ma coerente con assenza di sedute di qualità oggi (solo camminate), quindi nessun avviso HRV pertinente secondo la regola.\n\nNota: \"potenza_media\" non disponibile per entrambe le attività di camminata (dato mancante, non stimato).\n\nNessuna modifica al piano proposta: resto in attesa di tua conferma per eventuali aggiustamenti."
+  "judgment": "Nessun avviso critico oggi: sonno regolare (7.6h) e HRV (43) sopra la media dei 7 giorni precedenti (41.3), quindi non si attiva la regola HRV. L'unica attività registrata è \"Pesi\"; per questa i campi distanza_km e potenza_media risultano null (dato mancante, non inventato — normale per una sessione di forza). Form a -2.8: leggero affaticamento, nessuna azione automatica proposta, valutare se serve recupero extra"
 }
