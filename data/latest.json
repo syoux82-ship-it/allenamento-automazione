@@ -1,25 +1,17 @@
 {
-  "generated_at": "2026-12-12T20:22:40.507612Z",
+  "generated_at": "2026-12-13T19:41:39.150082Z",
   "metrics": {
-    "date": "2026-12-11",
-    "ctl": 26.301508,
-    "atl": 29.079962,
-    "form": -2.8,
-    "eftp": 255.0,
-    "resting_hr": 43,
+    "date": "2026-12-12",
+    "ctl": 25.682678,
+    "atl": 25.208776,
+    "form": 0.5,
+    "eftp": 254.74501,
+    "resting_hr": 44,
     "hrv": 43.0,
-    "hrv_avg_7d_precedenti": 41.3,
-    "sleep_hours": 7.6,
-    "stress_medio": 25
+    "hrv_avg_7d_precedenti": 40.9,
+    "sleep_hours": 5.7,
+    "stress_medio": 20
   },
-  "attivita_oggi": [
-    {
-      "nome": "Pesi",
-      "tipo": "strength_training",
-      "durata_min": 55.9,
-      "distanza_km": null,
-      "potenza_media": null
-    }
-  ],
-  "judgment": "Nessun avviso critico oggi: sonno regolare (7.6h) e HRV (43) sopra la media dei 7 giorni precedenti (41.3), quindi non si attiva la regola HRV. L'unica attività registrata è \"Pesi\"; per questa i campi distanza_km e potenza_media risultano null (dato mancante, non inventato — normale per una sessione di forza). Form a -2.8: leggero affaticamento, nessuna azione automatica proposta, valutare se serve recupero extra"
+  "attivita_oggi": [],
+  "judgment": "Sonno sotto soglia: 5.7 ore registrate, meno delle 6 ore raccomandate. Consiglia a Sebastiano di valutare un recupero extra o un allenamento più leggero oggi, se possibile. Nessuna attività registrata oggi, quindi non ci sono altri parametri da segnalare (HRV coerente con la norma, CTL/ATL/form regolari)."
 }
