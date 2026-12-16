@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:54:09.003690Z",
+  "generated_at": "2026-12-16T15:45:21.846895Z",
   "metrics": {
     "date": "2026-12-15",
     "ctl": 28.608494,
@@ -13,5 +13,5 @@
     "stress_medio": 22
   },
   "attivita_oggi": [],
-  "judgment": "(giudizio non disponibile: nessun blocco di testo nella risposta dell'AI)"
+  "judgment": "Form a -10.0 con CTL 28.6/ATL 38.6: fatica accumulata non trascurabile, nonostante nessuna attività registrata oggi. Nessun avviso HRV: non risulta una seduta di qualità odierna (attività assenti), quindi la regola non si applica. Sonno 7.2h, nella norma. Consiglio di monitorare il trend di affaticamento nei prossimi giorni prima di inserire sedute intense."
 }
