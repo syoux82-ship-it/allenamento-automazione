@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T10:55:34.475294Z",
+  "generated_at": "2026-12-19T10:26:38.267448Z",
   "metrics": {
-    "date": "2026-12-17",
-    "ctl": 29.07014,
-    "atl": 38.023335,
-    "form": -9.0,
+    "date": "2026-12-18",
+    "ctl": 28.38617,
+    "atl": 32.96159,
+    "form": -4.6,
     "eftp": 254.74501,
-    "resting_hr": 46,
-    "hrv": 37.0,
-    "hrv_avg_7d_precedenti": 42.7,
-    "sleep_hours": 8.2,
-    "stress_medio": 26
+    "resting_hr": 45,
+    "hrv": 46.0,
+    "hrv_avg_7d_precedenti": 42.2,
+    "sleep_hours": 8.1,
+    "stress_medio": 25
   },
   "attivita_oggi": [],
-  "judgment": "Nessun avviso: oggi non risultano attività (quindi nessuna seduta di qualità da valutare per l'HRV) e il sonno è nella norma (8.2h)."
+  "judgment": "Nessun avviso: sonno regolare (8.1h), HRV in linea/superiore alla media recente e nessuna attività di qualità odierna da valutare. Form a -4.6 (lieve affaticamento accumulato), ma non rientra nei criteri di allerta definiti."
 }
