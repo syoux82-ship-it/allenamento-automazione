@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-19T10:26:38.267448Z",
+  "generated_at": "2026-12-20T10:33:13.648626Z",
   "metrics": {
-    "date": "2026-12-18",
-    "ctl": 28.38617,
-    "atl": 32.96159,
-    "form": -4.6,
+    "date": "2026-12-19",
+    "ctl": 29.035877,
+    "atl": 36.02851,
+    "form": -7.0,
     "eftp": 254.74501,
-    "resting_hr": 45,
-    "hrv": 46.0,
-    "hrv_avg_7d_precedenti": 42.2,
-    "sleep_hours": 8.1,
-    "stress_medio": 25
+    "resting_hr": 43,
+    "hrv": 56.0,
+    "hrv_avg_7d_precedenti": 42.7,
+    "sleep_hours": 6.8,
+    "stress_medio": 15
   },
-  "attivita_oggi": [],
-  "judgment": "Nessun avviso: sonno regolare (8.1h), HRV in linea/superiore alla media recente e nessuna attività di qualità odierna da valutare. Form a -4.6 (lieve affaticamento accumulato), ma non rientra nei criteri di allerta definiti."
+  "attivita_oggi": [
+    {
+      "nome": "Ciclismo indoor",
+      "tipo": "indoor_cycling",
+      "durata_min": 70.1,
+      "distanza_km": 30.5,
+      "potenza_media": 174.0
+    }
+  ],
+  "judgment": "Nessun avviso da segnalare: sonno 6.8h (>6h, ok), HRV oggi 56 è superiore alla media dei 7gg precedenti (42.7), quindi non c'è calo da monitorare, e la seduta odierna è ciclismo indoor a intensità moderata (174W medi vs eFTP 254.7), non una seduta di qualità."
 }
