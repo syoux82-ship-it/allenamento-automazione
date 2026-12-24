@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T11:58:05.802158Z",
+  "generated_at": "2026-12-24T12:05:11.040876Z",
   "metrics": {
-    "date": "2026-12-22",
-    "ctl": 31.02345,
-    "atl": 42.77447,
-    "form": -11.8,
+    "date": "2026-12-23",
+    "ctl": 30.293522,
+    "atl": 37.080242,
+    "form": -6.8,
     "eftp": 254.74501,
     "resting_hr": 43,
     "hrv": 51.0,
-    "hrv_avg_7d_precedenti": 46.7,
-    "sleep_hours": 7.0,
-    "stress_medio": 24
+    "hrv_avg_7d_precedenti": 47.9,
+    "sleep_hours": 7.5,
+    "stress_medio": 21
   },
   "attivita_oggi": [],
-  "judgment": "Nessun avviso da segnalare oggi: HRV (51.0) è superiore alla media dei 7 giorni precedenti (46.7), quindi non si applica la regola di affaticamento; il sonno (7.0h) è sopra soglia; non risultano attività odierne, quindi nessuna seduta di qualità da valutare."
+  "judgment": "Nessun avviso: sonno regolare (7.5h), HRV oggi (51) sopra la media dei 7 giorni precedenti (47.9), e non essendoci attività odierne non si applica la regola sulla seduta di qualità."
 }
