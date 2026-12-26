@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T11:55:12.285787Z",
+  "generated_at": "2026-12-26T11:25:30.054965Z",
   "metrics": {
-    "date": "2026-12-24",
-    "ctl": 29.580767,
-    "atl": 32.144043,
-    "form": -2.6,
+    "date": "2026-12-25",
+    "ctl": 28.88478,
+    "atl": 27.86496,
+    "form": 1.0,
     "eftp": 254.74501,
-    "resting_hr": 42,
-    "hrv": 69.0,
-    "hrv_avg_7d_precedenti": 48.9,
-    "sleep_hours": 5.4,
-    "stress_medio": 22
+    "resting_hr": 43,
+    "hrv": 60.0,
+    "hrv_avg_7d_precedenti": 53.4,
+    "sleep_hours": 5.7,
+    "stress_medio": 19
   },
   "attivita_oggi": [],
-  "judgment": "Sebastiano, oggi hai dormito solo 5.4 ore: sotto le 6 ore consigliate, tienine conto nella gestione della giornata e nel recupero. L'HRV di oggi (69) è ben sopra la media dei 7 giorni precedenti (48.9), quindi nessun allarme da quel fronte. Form a -2.6 e nessuna attività registrata oggi: situazione di carico moderato, nessuna azione automatica proposta."
+  "judgment": "Sonno sotto soglia: solo 5.7 ore, meno delle 6 raccomandate — monitorare recupero nei prossimi giorni. HRV oggi (60) è superiore alla media dei 7 giorni precedenti (53.4), quindi nessun avviso in merito. Nessuna attività registrata oggi. Form e CTL/ATL nella norma, nessuna proposta di modifica al piano."
 }
