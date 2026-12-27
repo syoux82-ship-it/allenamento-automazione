@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T11:25:30.054965Z",
+  "generated_at": "2026-12-27T11:33:38.912526Z",
   "metrics": {
-    "date": "2026-12-25",
-    "ctl": 28.88478,
-    "atl": 27.86496,
-    "form": 1.0,
+    "date": "2026-12-26",
+    "ctl": 29.89921,
+    "atl": 33.74031,
+    "form": -3.8,
     "eftp": 254.74501,
-    "resting_hr": 43,
-    "hrv": 60.0,
-    "hrv_avg_7d_precedenti": 53.4,
-    "sleep_hours": 5.7,
-    "stress_medio": 19
+    "resting_hr": 42,
+    "hrv": 48.0,
+    "hrv_avg_7d_precedenti": 55.4,
+    "sleep_hours": 7.8,
+    "stress_medio": 29
   },
   "attivita_oggi": [],
-  "judgment": "Sonno sotto soglia: solo 5.7 ore, meno delle 6 raccomandate — monitorare recupero nei prossimi giorni. HRV oggi (60) è superiore alla media dei 7 giorni precedenti (53.4), quindi nessun avviso in merito. Nessuna attività registrata oggi. Form e CTL/ATL nella norma, nessuna proposta di modifica al piano."
+  "judgment": "Nessun avviso: oggi non risultano attività registrate, il sonno è nella norma (7.8h) e l'HRV, pur sotto media (48 vs 55.4), non richiede segnalazione in assenza di una seduta di qualità odierna."
 }
