@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-28T13:51:57.368287Z",
+  "generated_at": "2026-12-29T13:16:32.641502Z",
   "metrics": {
-    "date": "2026-12-27",
-    "ctl": 29.195732,
-    "atl": 29.24873,
-    "form": -0.1,
-    "eftp": 254.49026,
+    "date": "2026-12-28",
+    "ctl": 30.27343,
+    "atl": 35.339233,
+    "form": -5.1,
+    "eftp": 254.23578,
     "resting_hr": 44,
-    "hrv": 45.0,
-    "hrv_avg_7d_precedenti": 54.3,
-    "sleep_hours": 7.2,
-    "stress_medio": 23
+    "hrv": 50.0,
+    "hrv_avg_7d_precedenti": 54.9,
+    "sleep_hours": 8.5,
+    "stress_medio": 25
   },
-  "attivita_oggi": [],
-  "judgment": "Nessun avviso: sonno regolare (7.2h), nessuna attività odierna di qualità registrata quindi il calo HRV (45 vs media 54.3) non attiva la regola prevista, e gli altri parametri rientrano nella norma."
+  "attivita_oggi": [
+    {
+      "nome": "Ciclismo indoor",
+      "tipo": "indoor_cycling",
+      "durata_min": 86.8,
+      "distanza_km": 45.3,
+      "potenza_media": 167.0
+    }
+  ],
+  "judgment": "Nessun avviso da segnalare: sonno regolare (8.5h), seduta odierna a intensità Z2 (167W su eFTP 254W, non è seduta di qualità), e non ho elementi sufficienti per stabilire se il calo HRV (50 vs media 54.9) persista da almeno 2 giorni consecutivi, quindi non sollevo l'"
 }
