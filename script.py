@@ -130,6 +130,49 @@ def fetch_intervals(target_date: date) -> list[dict]:
     return sorted(body, key=lambda entry: entry.get("id") or entry.get("date") or "")
 
 
+def fetch_intervals_activities(target_date: date) -> list[dict]:
+    """Attivita' degli ultimi 7 giorni da Intervals.icu (sola lettura).
+    Non deve mai far fallire lo script: in caso di errore ritorna []."""
+    import requests
+
+    try:
+        athlete_id = os.environ["INTERVALS_ATHLETE_ID"]
+        api_key = os.environ["INTERVALS_API_KEY"]
+        oldest = target_date - timedelta(days=6)
+        resp = requests.get(
+            f"https://intervals.icu/api/v1/athlete/{athlete_id}/activities",
+            params={"oldest": oldest.isoformat(), "newest": target_date.isoformat()},
+            auth=("API_KEY", api_key),
+            timeout=30,
+        )
+        resp.raise_for_status()
+        body = resp.json()
+    except Exception as exc:  # noqa: BLE001
+        print(f"Avviso: attivita' Intervals non disponibili ({exc})", file=sys.stderr)
+        return []
+
+    if isinstance(body, dict):
+        body = [body]
+    result = []
+    for a in body or []:
+        moving = a.get("moving_time") or 0
+        dist = a.get("distance") or 0
+        result.append(
+            {
+                "id": a.get("id"),
+                "inizio": (a.get("start_date_local") or "")[:16],
+                "tipo": a.get("type"),
+                "nome": a.get("name"),
+                "durata_min": round(moving / 60, 1) or None,
+                "distanza_km": round(dist / 1000, 1) or None,
+                "carico": a.get("icu_training_load"),
+                "potenza_media": a.get("icu_average_watts"),
+                "fc_media": a.get("average_heartrate"),
+                "fonte": a.get("source"),
+            }
+        )
+    return sorted(result, key=lambda x: x.get("inizio") or "")
+
 # ---------------------------------------------------------------------------
 # 2. Regole gia' definite nel progetto
 # ---------------------------------------------------------------------------
@@ -396,6 +439,7 @@ def main() -> int:
     garmin_data["activities"] = deduplicate_activities(garmin_data.get("activities", []))
     metrics = compute_training_metrics(garmin_data, intervals_history)
     metrics["date"] = target_date.isoformat()
+    attivita_intervals = fetch_intervals_activities(target_date)
 
     activities_today = summarize_activities(garmin_data["activities"])
 
@@ -408,6 +452,7 @@ def main() -> int:
         "generated_at": datetime.utcnow().isoformat() + "Z",
         "metrics": metrics,
         "attivita_oggi": activities_today,
+        "attivita_intervals": attivita_intervals,
         "judgment": judgment,
     }
 
