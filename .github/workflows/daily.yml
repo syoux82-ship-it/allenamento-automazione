@@ -2,9 +2,10 @@ name: Aggiornamento giornaliero allenamento
 
 on:
   schedule:
-    # 05:00 UTC = 06:00 Europe/Rome in inverno (ora solare), 07:00 in estate (ora legale).
-    # GitHub Actions usa sempre UTC: se vuoi un orario civile fisso in Italia, aggiorna
-    # questa riga due volte l'anno (fine marzo e fine ottobre), oppure accetta lo scarto di un'ora.
+    # Tre tentativi al giorno: 03:13, 04:43 e 06:13 UTC (in inverno 04:13, 05:43 e 07:13 in Italia).
+    # GitHub puo' ritardare le esecuzioni anche di ore: servono piu' tentativi perche' data/latest.json
+    # sia pronto prima della mail delle 08:20. Ogni esecuzione riscrive latest.json.
+    # Con l'ora legale (fine marzo) gli orari vanno anticipati di un'ora; a fine ottobre tornano questi.
     - cron: "13 3 * * *"
     - cron: "43 4 * * *"
     - cron: "13 6 * * *"
