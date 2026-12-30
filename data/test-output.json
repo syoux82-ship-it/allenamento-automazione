@@ -1,25 +1,43 @@
 {
-  "generated_at": "2026-11-27T14:12:43.718291Z",
+  "generated_at": "2026-12-30T08:17:55.093398Z",
   "metrics": {
-    "date": "2026-11-23",
-    "ctl": 27.098446,
-    "atl": 27.095125,
-    "form": 0.0,
-    "eftp": 232.3471,
-    "resting_hr": 45,
-    "hrv": 56.0,
-    "hrv_avg_7d_precedenti": 55.1,
-    "sleep_hours": 6.6,
-    "stress_medio": 27
+    "date": "2026-12-29",
+    "ctl": 29.561148,
+    "atl": 30.6348,
+    "form": -1.1,
+    "eftp": 253.98155,
+    "resting_hr": 47,
+    "hrv": null,
+    "hrv_avg_7d_precedenti": 53.4,
+    "sleep_hours": null,
+    "stress_medio": 28
   },
-  "attivita_oggi": [
+  "attivita_oggi": [],
+  "attivita_intervals": [
     {
+      "id": "i227951068",
+      "inizio": "2026-12-26T10:25",
+      "tipo": "VirtualRide",
+      "nome": "Z2 90' con attivazioni",
+      "durata_min": 79.1,
+      "distanza_km": 42.0,
+      "carico": 72,
+      "potenza_media": 178,
+      "fc_media": 121,
+      "fonte": "OAUTH_CLIENT"
+    },
+    {
+      "id": "i228875380",
+      "inizio": "2026-12-28T12:28",
+      "tipo": "VirtualRide",
       "nome": "Ciclismo indoor",
-      "tipo": "indoor_cycling",
-      "durata_min": 48.5,
-      "distanza_km": 24.3,
-      "potenza_media": 149.0
+      "durata_min": 85.9,
+      "distanza_km": 45.3,
+      "carico": 75,
+      "potenza_media": 167,
+      "fc_media": 119,
+      "fonte": "GARMIN_CONNECT"
     }
   ],
-  "judgment": "Nessun avviso: HRV in linea con la media recente, sonno sopra soglia (6.6h) e nessuna seduta di qualità rilevata oggi. Form a 0.0 indica equilibrio tra carico acuto e cronico, situazione stabile."
+  "judgment": "Nessun avviso critico da segnalare: non ci sono attività registrate oggi, quindi non essendoci una seduta di qualità la regola sull'HRV non si applica (nonostante la media 7gg di 53.4 sia da monitorare). Dati mancanti: HRV odierno e ore di sonno non disponibili (null) — tienine conto senza ipotesi. Form a -1.1 indica affaticamento lieve ma coerente con un giorno di riposo."
 }
