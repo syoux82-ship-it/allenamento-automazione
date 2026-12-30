@@ -5,7 +5,9 @@ on:
     # 05:00 UTC = 06:00 Europe/Rome in inverno (ora solare), 07:00 in estate (ora legale).
     # GitHub Actions usa sempre UTC: se vuoi un orario civile fisso in Italia, aggiorna
     # questa riga due volte l'anno (fine marzo e fine ottobre), oppure accetta lo scarto di un'ora.
-    - cron: "0 5 * * *"
+    - cron: "13 3 * * *"
+    - cron: "43 4 * * *"
+    - cron: "13 6 * * *"
   workflow_dispatch:
     inputs:
       data_test:
