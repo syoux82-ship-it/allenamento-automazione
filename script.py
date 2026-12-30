@@ -405,8 +405,23 @@ def write_output(payload: dict, *, test_mode: bool) -> None:
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
-    with HISTORY_PATH.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(payload, ensure_ascii=False) + "\n")
+    # Una sola riga di storico per data: se lo script gira piu' volte nello
+    # stesso giorno, la riga di quella data viene sostituita, non duplicata.
+    new_date = (payload.get("metrics") or {}).get("date")
+    kept = []
+    if HISTORY_PATH.exists():
+        for line in HISTORY_PATH.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                line_date = (json.loads(line).get("metrics") or {}).get("date")
+            except ValueError:
+                line_date = None
+            if line_date is not None and line_date == new_date:
+                continue
+            kept.append(line)
+    kept.append(json.dumps(payload, ensure_ascii=False))
+    HISTORY_PATH.write_text("\n".join(kept) + "\n", encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------
