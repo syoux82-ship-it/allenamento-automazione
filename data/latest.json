@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:56:29.002489Z",
+  "generated_at": "2026-12-31T12:44:19.410901Z",
   "metrics": {
     "date": "2026-12-30",
     "ctl": 28.865623,
@@ -39,5 +39,5 @@
       "fonte": "GARMIN_CONNECT"
     }
   ],
-  "judgment": "Nessun avviso: i parametri di oggi sono tutti nella norma (HRV in miglioramento, sonno adeguato, nessuna attività registrata da valutare)."
+  "judgment": "Nessun avviso da segnalare: parametri odierni nella norma (HRV 62 ms, in miglioramento rispetto alla media dei 7 giorni precedenti; sonno 7.2h; form +2.3). Nessuna attività registrata oggi."
 }
