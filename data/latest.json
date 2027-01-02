@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:24:41.193812Z",
+  "generated_at": "2027-01-02T11:46:13.742227Z",
   "metrics": {
     "date": "2027-01-01",
     "ctl": 29.843733,
@@ -51,5 +51,5 @@
       "fonte": "OAUTH_CLIENT"
     }
   ],
-  "judgment": "Oggi mancano i dati di sonno, HRV e frequenza cardiaca a riposo (tutti null): non posso valutare recupero o qualità del sonno, quindi nessun avviso automatico su questi fronti. Non essendoci attività registrate oggi, la regola HRV su sedute di qualità non è applicabile. Form a -1.8: leggero affaticamento accumulato, tienilo d'occhio ma non è un valore critico."
+  "judgment": "Dati mancanti oggi: frequenza cardiaca a riposo, HRV giornaliero e ore di sonno non disponibili (null), quindi non posso valutarli nel dettaglio. Nessuna attività registrata e nessuna seduta di qualità prevista, quindi l'avviso HRV non si applica nonostante la media 7gg (55.7) sia da monitorare. Form a -1.8 segnala lieve affaticamento accumulato: giornata di recupero adeguata."
 }
